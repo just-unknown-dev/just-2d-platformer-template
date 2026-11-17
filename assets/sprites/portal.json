@@ -1,0 +1,108 @@
+{
+  "frames": {
+    "portal 0": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 44,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 64
+      },
+      "duration": 120
+    },
+    "portal 1": {
+      "frame": {
+        "x": 48,
+        "y": 2,
+        "w": 44,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 64
+      },
+      "duration": 120
+    },
+    "portal 2": {
+      "frame": {
+        "x": 2,
+        "y": 68,
+        "w": 44,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 64
+      },
+      "duration": 120
+    },
+    "portal 3": {
+      "frame": {
+        "x": 48,
+        "y": 68,
+        "w": 44,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 64
+      },
+      "duration": 120
+    }
+  },
+  "meta": {
+    "app": "just_sprite_editor (aseprite-compatible)",
+    "version": "1",
+    "image": "portal.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 94,
+      "h": 134
+    },
+    "scale": "2",
+    "frameTags": [
+      {
+        "name": "swirl",
+        "from": 0,
+        "to": 3,
+        "direction": "forward",
+        "color": "#7de6b1ff"
+      }
+    ]
+  }
+}

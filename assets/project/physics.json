@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "layers": [
+    {
+      "index": 0,
+      "name": "World",
+      "description": "Ground, walls, platforms."
+    },
+    {
+      "index": 1,
+      "name": "Player",
+      "color": 4282557941
+    },
+    {
+      "index": 2,
+      "name": "Enemy",
+      "color": 4294933093
+    },
+    {
+      "index": 3,
+      "name": "Pickup",
+      "color": 4294956103
+    },
+    {
+      "index": 4,
+      "name": "Prop",
+      "color": 4288704068
+    },
+    {
+      "index": 5,
+      "name": "Debris",
+      "color": 4288320906,
+      "description": "What is left of a defeated enemy: it lies on the ground and nothing else touches it.",
+      "ignores": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

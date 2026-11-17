@@ -1,0 +1,142 @@
+{
+  "formatVersion": 1,
+  "name": "Coin",
+  "sceneFormat": 11,
+  "entities": [
+    {
+      "id": "root",
+      "name": "Coin",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteAnimationComponent",
+          "fields": {
+            "atlasPath": "assets/sprites/coin.json",
+            "clip": "spin",
+            "playOnStart": true,
+            "speed": 1.0,
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "RigidBody2DComponent",
+          "fields": {
+            "bodyType": "static",
+            "mass": 0.0,
+            "layer": 3,
+            "collidesWith": null,
+            "isSensor": true,
+            "friction": 0.5,
+            "restitution": 0.0,
+            "gravityScale": 1.0,
+            "linearDamping": 0.05,
+            "angularDamping": 0.05,
+            "continuousCollision": false,
+            "canSleep": true,
+            "lockRotation": false,
+            "initialVelocity": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "initialAngularVelocity": 0.0,
+            "groupIndex": 0
+          }
+        },
+        {
+          "type": "Collider2DComponent",
+          "fields": {
+            "shape": "box",
+            "size": {
+              "x": 18.0,
+              "y": 18.0
+            },
+            "radius": 32.0,
+            "height": 64.0,
+            "points": [
+              {
+                "dx": -32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": 32.0
+              },
+              {
+                "dx": -32.0,
+                "dy": 32.0
+              }
+            ],
+            "cornerRadius": 0.0,
+            "thickness": 2.0,
+            "loop": false,
+            "offset": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "oneWay": false,
+            "oneWayDirection": "fromAbove",
+            "reflectivity": 0.0,
+            "showDebugOutline": false
+          }
+        },
+        {
+          "type": "CollectibleComponent",
+          "fields": {
+            "kind": "coin",
+            "value": 1,
+            "destroyOnCollect": true
+          }
+        },
+        {
+          "type": "TagComponent",
+          "fields": {
+            "tags": [
+              "coin"
+            ]
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "main",
+            "layer": 0,
+            "zOrder": 6,
+            "mapLayer": null
+          }
+        }
+      ]
+    }
+  ]
+}
+

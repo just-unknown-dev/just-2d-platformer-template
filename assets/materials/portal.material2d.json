@@ -1,0 +1,15 @@
+{
+  "formatVersion": 2,
+  "wave": {
+    "amplitude": 1.5,
+    "wavelength": 24.0,
+    "speed": 2.0
+  },
+  "emissive": {},
+  "glow": {
+    "color": 4286578656,
+    "radius": 10.0,
+    "strength": 1.4
+  }
+}
+

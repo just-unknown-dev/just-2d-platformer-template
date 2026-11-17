@@ -1,0 +1,257 @@
+{
+  "version": 3,
+  "atlas": "assets/sprites/pip.json",
+  "entry": "idle",
+  "parameters": [
+    {
+      "name": "speed",
+      "type": "float",
+      "binding": "speedX"
+    },
+    {
+      "name": "vy",
+      "type": "float",
+      "binding": "velocityY"
+    },
+    {
+      "name": "grounded",
+      "type": "bool",
+      "binding": "grounded"
+    },
+    {
+      "name": "jumps",
+      "type": "float",
+      "binding": "jumpsUsed"
+    },
+    {
+      "name": "stunned",
+      "type": "bool"
+    }
+  ],
+  "states": [
+    {
+      "name": "idle",
+      "x": 300.0,
+      "y": 40.0
+    },
+    {
+      "name": "run",
+      "x": 540.0,
+      "y": 40.0,
+      "events": [
+        {
+          "name": "footstep"
+        },
+        {
+          "name": "footstep",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "name": "jump",
+      "x": 300.0,
+      "y": 200.0
+    },
+    {
+      "name": "double_jump",
+      "x": 540.0,
+      "y": 200.0
+    },
+    {
+      "name": "fall",
+      "x": 780.0,
+      "y": 200.0
+    },
+    {
+      "name": "land",
+      "x": 780.0,
+      "y": 40.0
+    },
+    {
+      "name": "hurt",
+      "x": 540.0,
+      "y": 360.0
+    }
+  ],
+  "transitions": [
+    {
+      "from": "*",
+      "to": "hurt",
+      "conditions": [
+        {
+          "param": "stunned",
+          "op": "==",
+          "value": true
+        }
+      ]
+    },
+    {
+      "from": "hurt",
+      "to": "idle",
+      "conditions": [
+        {
+          "param": "stunned",
+          "op": "==",
+          "value": false
+        }
+      ]
+    },
+    {
+      "from": "*",
+      "to": "double_jump",
+      "conditions": [
+        {
+          "param": "stunned",
+          "op": "==",
+          "value": false
+        },
+        {
+          "param": "grounded",
+          "op": "==",
+          "value": false
+        },
+        {
+          "param": "jumps",
+          "op": ">=",
+          "value": 2
+        },
+        {
+          "param": "vy",
+          "op": "<",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "from": "*",
+      "to": "jump",
+      "conditions": [
+        {
+          "param": "stunned",
+          "op": "==",
+          "value": false
+        },
+        {
+          "param": "grounded",
+          "op": "==",
+          "value": false
+        },
+        {
+          "param": "jumps",
+          "op": "<",
+          "value": 2
+        },
+        {
+          "param": "vy",
+          "op": "<",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "from": "*",
+      "to": "fall",
+      "conditions": [
+        {
+          "param": "stunned",
+          "op": "==",
+          "value": false
+        },
+        {
+          "param": "grounded",
+          "op": "==",
+          "value": false
+        },
+        {
+          "param": "vy",
+          "op": ">=",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "from": "fall",
+      "to": "land",
+      "conditions": [
+        {
+          "param": "grounded",
+          "op": "==",
+          "value": true
+        }
+      ]
+    },
+    {
+      "from": "jump",
+      "to": "idle",
+      "conditions": [
+        {
+          "param": "grounded",
+          "op": "==",
+          "value": true
+        }
+      ]
+    },
+    {
+      "from": "double_jump",
+      "to": "idle",
+      "conditions": [
+        {
+          "param": "grounded",
+          "op": "==",
+          "value": true
+        }
+      ]
+    },
+    {
+      "from": "land",
+      "to": "run",
+      "conditions": [
+        {
+          "param": "speed",
+          "op": ">",
+          "value": 20
+        }
+      ]
+    },
+    {
+      "from": "land",
+      "to": "idle",
+      "conditions": [],
+      "hasExitTime": true,
+      "exitTime": 1.0
+    },
+    {
+      "from": "idle",
+      "to": "run",
+      "conditions": [
+        {
+          "param": "speed",
+          "op": ">",
+          "value": 20
+        }
+      ]
+    },
+    {
+      "from": "run",
+      "to": "idle",
+      "conditions": [
+        {
+          "param": "speed",
+          "op": "<=",
+          "value": 20
+        }
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "name": "Action",
+      "weight": 1.0,
+      "slot": true,
+      "entry": "",
+      "states": [],
+      "transitions": []
+    }
+  ]
+}

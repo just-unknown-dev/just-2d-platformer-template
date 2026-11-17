@@ -1,0 +1,10 @@
+{
+  "formatVersion": 2,
+  "emissive": {},
+  "glow": {
+    "color": 4285523711,
+    "radius": 7.0,
+    "strength": 1.2
+  }
+}
+

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "atlas": "assets/sprites/slime_green.json",
+  "entry": "walk",
+  "parameters": [],
+  "states": [
+    {
+      "name": "walk",
+      "x": 300.0,
+      "y": 40.0
+    }
+  ],
+  "transitions": []
+}

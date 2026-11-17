@@ -1,0 +1,33 @@
+{
+  "formatVersion": 3,
+  "name": "gem_bob",
+  "duration": 1.6,
+  "wrap": "loop",
+  "tracks": [
+    {
+      "kind": "property",
+      "component": "TransformComponent",
+      "field": "position",
+      "channel": "y",
+      "mode": "relative",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 0.0,
+          "i": "eased",
+          "e": "easeInOutSine"
+        },
+        {
+          "t": 0.8,
+          "v": -6.0,
+          "i": "eased",
+          "e": "easeInOutSine"
+        },
+        {
+          "t": 1.6,
+          "v": 0.0
+        }
+      ]
+    }
+  ]
+}

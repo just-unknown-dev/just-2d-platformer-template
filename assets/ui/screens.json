@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "theme": "assets/ui/default.uitheme.json",
+  "screens": [
+    {
+      "path": "assets/ui/hud.ui.json",
+      "startOpen": true
+    },
+    {
+      "path": "assets/ui/pause.ui.json"
+    },
+    {
+      "path": "assets/ui/controls.ui.json"
+    },
+    {
+      "path": "assets/ui/device_lost.ui.json"
+    },
+    {
+      "path": "assets/ui/complete.ui.json"
+    }
+  ]
+}

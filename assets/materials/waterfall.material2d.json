@@ -1,0 +1,18 @@
+{
+  "formatVersion": 2,
+  "wave": {
+    "amplitude": 1.0,
+    "wavelength": 40.0,
+    "direction": "vertical"
+  },
+  "scroll": {
+    "speed": [
+      0.0,
+      90.0
+    ]
+  },
+  "emissive": {
+    "amount": 0.25
+  }
+}
+

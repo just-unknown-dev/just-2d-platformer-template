@@ -1,0 +1,10 @@
+{
+  "formatVersion": 2,
+  "emissive": {
+    "amount": 0.8
+  },
+  "glow": {
+    "color": 4288544634
+  }
+}
+

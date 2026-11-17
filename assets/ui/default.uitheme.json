@@ -1,0 +1,46 @@
+{
+  "name": "default",
+  "palette": {
+    "primary": 4283337983,
+    "onPrimary": 4294967295,
+    "surface": 3423606816,
+    "onSurface": 4294112760,
+    "accent": 4294952253,
+    "danger": 4293216333,
+    "success": 4282242700,
+    "muted": 4287272102,
+    "outline": 872415231
+  },
+  "textStyles": {
+    "title": {
+      "size": 28,
+      "weight": 700,
+      "color": 4294967295,
+      "outline": {
+        "color": 3422552064,
+        "width": 3
+      }
+    },
+    "body": {
+      "size": 16,
+      "color": 4294112760,
+      "shadow": {
+        "color": 2566914048,
+        "dx": 0,
+        "dy": 1,
+        "blur": 3
+      }
+    },
+    "caption": {
+      "size": 12,
+      "color": 4287272102
+    },
+    "button": {
+      "size": 15,
+      "weight": 600,
+      "color": 4294967295
+    }
+  },
+  "radius": 10,
+  "spacing": 12
+}

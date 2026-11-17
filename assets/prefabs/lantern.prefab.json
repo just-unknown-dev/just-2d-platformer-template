@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "name": "Lantern",
+  "sceneFormat": 11,
+  "entities": [
+    {
+      "id": "root",
+      "name": "Lantern",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/lantern.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "Material2DComponent",
+          "fields": {
+            "material": "assets/materials/emissive.material2d.json",
+            "overrides": {}
+          }
+        },
+        {
+          "type": "Light2DComponent",
+          "fields": {
+            "kind": "point",
+            "color": 4294948963,
+            "intensity": 2.0,
+            "radius": 300.0,
+            "height": 70.0,
+            "falloff": 1.5,
+            "coneAngle": 60.0,
+            "coneSoftness": 0.25,
+            "castShadows": true,
+            "enabled": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "main",
+            "layer": 0,
+            "zOrder": -1,
+            "mapLayer": null
+          }
+        }
+      ]
+    }
+  ]
+}
+

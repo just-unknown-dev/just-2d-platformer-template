@@ -1,0 +1,130 @@
+{
+  "version": 3,
+  "atlas": "assets/skeletons/golem.skeleton2d.json",
+  "entry": "move",
+  "parameters": [
+    {
+      "name": "speed",
+      "type": "float",
+      "binding": "speedX"
+    },
+    {
+      "name": "attack",
+      "type": "trigger"
+    },
+    {
+      "name": "flinch",
+      "type": "trigger"
+    }
+  ],
+  "states": [
+    {
+      "name": "move",
+      "x": 300.0,
+      "y": 40.0,
+      "blend": {
+        "type": "1d",
+        "parameter": "speed",
+        "motions": [
+          {
+            "clip": "idle"
+          },
+          {
+            "clip": "walk",
+            "threshold": 50.0
+          }
+        ]
+      }
+    }
+  ],
+  "transitions": [],
+  "layers": [
+    {
+      "name": "Attack",
+      "weight": 1.0,
+      "mask": {
+        "bones": [
+          "torso"
+        ]
+      },
+      "entry": "ready",
+      "states": [
+        {
+          "name": "ready",
+          "empty": true,
+          "x": 300.0,
+          "y": 40.0
+        },
+        {
+          "name": "slam",
+          "clip": "attack",
+          "x": 520.0,
+          "y": 40.0
+        }
+      ],
+      "transitions": [
+        {
+          "from": "ready",
+          "to": "slam",
+          "conditions": [
+            {
+              "param": "attack",
+              "op": "==",
+              "value": true
+            }
+          ],
+          "duration": 0.05
+        },
+        {
+          "from": "slam",
+          "to": "ready",
+          "conditions": [],
+          "hasExitTime": true,
+          "exitTime": 1.0,
+          "duration": 0.12
+        }
+      ]
+    },
+    {
+      "name": "Flinch",
+      "weight": 1.0,
+      "blending": "additive",
+      "entry": "still",
+      "states": [
+        {
+          "name": "still",
+          "empty": true,
+          "x": 300.0,
+          "y": 40.0
+        },
+        {
+          "name": "flinch",
+          "clip": "hurt",
+          "x": 520.0,
+          "y": 40.0
+        }
+      ],
+      "transitions": [
+        {
+          "from": "still",
+          "to": "flinch",
+          "conditions": [
+            {
+              "param": "flinch",
+              "op": "==",
+              "value": true
+            }
+          ]
+        },
+        {
+          "from": "flinch",
+          "to": "still",
+          "conditions": [],
+          "hasExitTime": true,
+          "exitTime": 1.0,
+          "duration": 0.05
+        }
+      ]
+    }
+  ]
+}

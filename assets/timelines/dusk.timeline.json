@@ -1,0 +1,27 @@
+{
+  "formatVersion": 3,
+  "name": "dusk",
+  "duration": 3.0,
+  "wrap": "once",
+  "tracks": [
+    {
+      "kind": "property",
+      "binding": {
+        "name": "Lighting"
+      },
+      "component": "Lighting2DComponent",
+      "field": "ambient",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 4294967295,
+          "i": "linear"
+        },
+        {
+          "t": 3.0,
+          "v": 4294951052
+        }
+      ]
+    }
+  ]
+}

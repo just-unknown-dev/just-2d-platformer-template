@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "tags": [
+    {
+      "name": "player",
+      "color": 4283417591,
+      "description": "Whoever is being played. Cameras, triggers and checkpoints look for it unless told otherwise."
+    },
+    {
+      "name": "enemy",
+      "color": 4294937189,
+      "description": "Given to enemies. The Level Designer shows them with an enemy icon."
+    },
+    {
+      "name": "coin",
+      "color": 4294296898,
+      "description": "Coins to collect."
+    },
+    {
+      "name": "gem",
+      "color": 4281717914,
+      "description": "Gems: harder to reach than coins."
+    }
+  ]
+}

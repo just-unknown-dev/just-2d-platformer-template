@@ -1,0 +1,59 @@
+{
+  "formatVersion": 3,
+  "name": "shrine_open",
+  "duration": 2.6,
+  "wrap": "once",
+  "tracks": [
+    {
+      "kind": "cameraShot",
+      "blocks": [
+        {
+          "start": 0.0,
+          "length": 2.2,
+          "value": "Shrine Camera",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "kind": "property",
+      "binding": {
+        "name": "Portal Light"
+      },
+      "component": "Light2DComponent",
+      "field": "intensity",
+      "keys": [
+        {
+          "t": 0.0,
+          "v": 0.0,
+          "i": "eased",
+          "e": "easeOutCubic"
+        },
+        {
+          "t": 1.4,
+          "v": 1.3
+        }
+      ]
+    },
+    {
+      "kind": "audio",
+      "blocks": [
+        {
+          "start": 0.3,
+          "length": 1.0,
+          "value": "assets/audio/checkpoint.wav",
+          "amount": 0.9
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "events": [
+        {
+          "time": 1.4,
+          "name": "shrine_open"
+        }
+      ]
+    }
+  ]
+}

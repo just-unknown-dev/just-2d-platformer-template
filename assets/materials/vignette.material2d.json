@@ -1,0 +1,9 @@
+{
+  "formatVersion": 2,
+  "kind": "screen",
+  "vignette": {
+    "amount": 0.3,
+    "softness": 0.6
+  }
+}
+

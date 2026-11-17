@@ -1,0 +1,84 @@
+{
+ "format": "jsprite",
+ "version": 1,
+ "width": 16,
+ "height": 12,
+ "export": {
+  "layout": "grid",
+  "padding": 1,
+  "trim": false,
+  "scale": 2
+ },
+ "palette": [],
+ "layers": [
+  {
+   "id": 1,
+   "name": "slime_ember"
+  }
+ ],
+ "frames": [
+  {
+   "id": 2,
+   "duration": 100
+  },
+  {
+   "id": 3,
+   "duration": 100
+  },
+  {
+   "id": 4,
+   "duration": 100
+  },
+  {
+   "id": 5,
+   "duration": 100
+  }
+ ],
+ "tags": [
+  {
+   "name": "walk",
+   "from": 0,
+   "to": 3,
+   "direction": "forward",
+   "color": "#7DE6B1"
+  }
+ ],
+ "cels": [
+  {
+   "layer": 1,
+   "frame": 2,
+   "x": 1,
+   "y": 0,
+   "w": 14,
+   "h": 12,
+   "data": "eNpjwAHkpLT/gzADEQCmFoT/7/ADY2QxXHpgakH4Q70eGCOLoeuF6QGre7ACjGH6QBgkDzMDphdZD0wfsnqYHnS9MD42DAJw9UhsWunDhSnVt8FLnmg9ILXIYQriE4OxxSExGKYeABSgOR4="
+  },
+  {
+   "layer": 1,
+   "frame": 3,
+   "x": 2,
+   "y": 0,
+   "w": 12,
+   "h": 12,
+   "data": "eNpjgAI5Ke3/IPx/hx8KhokzIAFkdR/q9VAwsj5ktWC5ByvAGF0PTB/MLrgYFrXI8ujq0dXB5JBpXOpBACYHY1NTPSE3kqJ+g5c8QbUgNchxAOLjw9jiGB+GqQMA8KQulg=="
+  },
+  {
+   "layer": 1,
+   "frame": 4,
+   "x": 1,
+   "y": 0,
+   "w": 14,
+   "h": 12,
+   "data": "eNpjwAHkpLT/gzADEQCmFoT/7/ADY2QxXHpgakH4Q70eGCOLoeuF6QGre7ACjGH6QBgkDzMDphdZD0wfsnqYHnS9MD42DAJw9UhsWunDhSnVt8FLnmg9ILXIYQriE4OxxSExGKYeABSgOR4="
+  },
+  {
+   "layer": 1,
+   "frame": 5,
+   "x": 0,
+   "y": 2,
+   "w": 16,
+   "h": 10,
+   "data": "eNpjwALkpLT/Y8MMeACyuv87/LBiXGah6/lQr4eB0dXAzICJI6v9/2AFGMP0gTCMDVeD5B50u2B6wez//+FqkNnoZuPClOrHh2H6N3jJk6wXpAc5DEF8UjC2OCQFw/QBAPeQNnI="
+  }
+ ]
+}

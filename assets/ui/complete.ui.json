@@ -1,0 +1,921 @@
+{
+  "format": 2,
+  "name": "Complete",
+  "entities": [
+    {
+      "name": "Complete",
+      "parentName": null,
+      "components": [
+        {
+          "type": "UiCanvasComponent",
+          "fields": {
+            "designW": 1280.0,
+            "designH": 720.0,
+            "scaleMode": "fit",
+            "safeArea": true,
+            "isScreen": true,
+            "modal": true,
+            "closesOnBack": false,
+            "transition": "scale",
+            "theme": "assets/ui/default.uitheme.json",
+            "sortOrder": 30,
+            "initialFocus": "CompleteAgain"
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteCard",
+      "parentName": "Complete",
+      "components": [
+        {
+          "type": "UiPanelComponent",
+          "fields": {
+            "colorRole": "surface",
+            "color": null,
+            "gradient": [],
+            "borderColor": null,
+            "borderWidth": 1.0,
+            "radius": 16.0,
+            "shadowBlur": 0.0,
+            "blur": 16.0,
+            "image": "",
+            "nineSlice": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            }
+          }
+        },
+        {
+          "type": "UiLayoutComponent",
+          "fields": {
+            "kind": "column",
+            "mainAxis": "start",
+            "crossAxis": "stretch",
+            "spacing": 12.0,
+            "padding": {
+              "l": 24.0,
+              "t": 24.0,
+              "r": 24.0,
+              "b": 24.0
+            },
+            "columns": 3,
+            "tight": false
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "anchored",
+            "anchor": {
+              "minX": 0.5,
+              "minY": 0.5,
+              "maxX": 0.5,
+              "maxY": 0.5
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 440.0,
+            "h": 256.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteTitle",
+      "parentName": "CompleteCard",
+      "components": [
+        {
+          "type": "UiTextComponent",
+          "fields": {
+            "textValue": "Level complete!",
+            "style": {
+              "outline": {
+                "color": 4278190080,
+                "width": 0.0
+              }
+            },
+            "styleRole": "title",
+            "w": 392.0,
+            "h": 40.0,
+            "align": "center",
+            "overflow": "visible",
+            "wrap": false,
+            "maxLines": null,
+            "revealSpeed": 0.0,
+            "layer": 0
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 392.0,
+            "h": 40.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteWinner",
+      "parentName": "CompleteCard",
+      "components": [
+        {
+          "type": "UiTextComponent",
+          "fields": {
+            "textValue": "{winnerName} reached the goal",
+            "style": {},
+            "styleRole": "body",
+            "w": 392.0,
+            "h": 24.0,
+            "align": "center",
+            "overflow": "visible",
+            "wrap": false,
+            "maxLines": null,
+            "revealSpeed": 0.0,
+            "layer": 0
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 392.0,
+            "h": 24.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteStats",
+      "parentName": "CompleteCard",
+      "components": [
+        {
+          "type": "UiPanelComponent",
+          "fields": {
+            "colorRole": "outline",
+            "color": null,
+            "gradient": [],
+            "borderColor": null,
+            "borderWidth": 0.0,
+            "radius": 10.0,
+            "shadowBlur": 0.0,
+            "blur": 0.0,
+            "image": "",
+            "nineSlice": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            }
+          }
+        },
+        {
+          "type": "UiLayoutComponent",
+          "fields": {
+            "kind": "row",
+            "mainAxis": "spaceEvenly",
+            "crossAxis": "center",
+            "spacing": 0.0,
+            "padding": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "columns": 3,
+            "tight": false
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 392.0,
+            "h": 60.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteCoins",
+      "parentName": "CompleteStats",
+      "components": [
+        {
+          "type": "UiLayoutComponent",
+          "fields": {
+            "kind": "column",
+            "mainAxis": "center",
+            "crossAxis": "center",
+            "spacing": 0.0,
+            "padding": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "columns": 3,
+            "tight": false
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 100.0,
+            "h": 44.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteCoinsLabel",
+      "parentName": "CompleteCoins",
+      "components": [
+        {
+          "type": "UiTextComponent",
+          "fields": {
+            "textValue": "COINS",
+            "style": {},
+            "styleRole": "caption",
+            "w": 100.0,
+            "h": 16.0,
+            "align": "center",
+            "overflow": "visible",
+            "wrap": false,
+            "maxLines": null,
+            "revealSpeed": 0.0,
+            "layer": 0
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 100.0,
+            "h": 16.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteCoinsValue",
+      "parentName": "CompleteCoins",
+      "components": [
+        {
+          "type": "UiTextComponent",
+          "fields": {
+            "textValue": "{coinsOfTotal}",
+            "style": {},
+            "styleRole": "value",
+            "w": 100.0,
+            "h": 26.0,
+            "align": "center",
+            "overflow": "visible",
+            "wrap": false,
+            "maxLines": null,
+            "revealSpeed": 0.0,
+            "layer": 0
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 100.0,
+            "h": 26.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteTime",
+      "parentName": "CompleteStats",
+      "components": [
+        {
+          "type": "UiLayoutComponent",
+          "fields": {
+            "kind": "column",
+            "mainAxis": "center",
+            "crossAxis": "center",
+            "spacing": 0.0,
+            "padding": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "columns": 3,
+            "tight": false
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 100.0,
+            "h": 44.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteTimeLabel",
+      "parentName": "CompleteTime",
+      "components": [
+        {
+          "type": "UiTextComponent",
+          "fields": {
+            "textValue": "TIME",
+            "style": {},
+            "styleRole": "caption",
+            "w": 100.0,
+            "h": 16.0,
+            "align": "center",
+            "overflow": "visible",
+            "wrap": false,
+            "maxLines": null,
+            "revealSpeed": 0.0,
+            "layer": 0
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 100.0,
+            "h": 16.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteTimeValue",
+      "parentName": "CompleteTime",
+      "components": [
+        {
+          "type": "UiTextComponent",
+          "fields": {
+            "textValue": "{time:mm:ss}",
+            "style": {},
+            "styleRole": "value",
+            "w": 100.0,
+            "h": 26.0,
+            "align": "center",
+            "overflow": "visible",
+            "wrap": false,
+            "maxLines": null,
+            "revealSpeed": 0.0,
+            "layer": 0
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 100.0,
+            "h": 26.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteDeaths",
+      "parentName": "CompleteStats",
+      "components": [
+        {
+          "type": "UiLayoutComponent",
+          "fields": {
+            "kind": "column",
+            "mainAxis": "center",
+            "crossAxis": "center",
+            "spacing": 0.0,
+            "padding": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "columns": 3,
+            "tight": false
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 100.0,
+            "h": 44.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteDeathsLabel",
+      "parentName": "CompleteDeaths",
+      "components": [
+        {
+          "type": "UiTextComponent",
+          "fields": {
+            "textValue": "DEATHS",
+            "style": {},
+            "styleRole": "caption",
+            "w": 100.0,
+            "h": 16.0,
+            "align": "center",
+            "overflow": "visible",
+            "wrap": false,
+            "maxLines": null,
+            "revealSpeed": 0.0,
+            "layer": 0
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 100.0,
+            "h": 16.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteDeathsValue",
+      "parentName": "CompleteDeaths",
+      "components": [
+        {
+          "type": "UiTextComponent",
+          "fields": {
+            "textValue": "{deaths}",
+            "style": {},
+            "styleRole": "value",
+            "w": 100.0,
+            "h": 26.0,
+            "align": "center",
+            "overflow": "visible",
+            "wrap": false,
+            "maxLines": null,
+            "revealSpeed": 0.0,
+            "layer": 0
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 100.0,
+            "h": 26.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteButtons",
+      "parentName": "CompleteCard",
+      "components": [
+        {
+          "type": "UiLayoutComponent",
+          "fields": {
+            "kind": "row",
+            "mainAxis": "center",
+            "crossAxis": "center",
+            "spacing": 12.0,
+            "padding": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "columns": 3,
+            "tight": false
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 392.0,
+            "h": 48.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteAgain",
+      "parentName": "CompleteButtons",
+      "components": [
+        {
+          "type": "UiButtonComponent",
+          "fields": {
+            "label": "Play again",
+            "labelStyle": {},
+            "styleRole": "button",
+            "onPressed": [
+              {
+                "kind": "custom:restart"
+              }
+            ],
+            "colorRole": "primary",
+            "color": null,
+            "borderColor": null,
+            "borderRadius": 10.0,
+            "w": 190.0,
+            "h": 48.0,
+            "layer": 0,
+            "enabled": true
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 190.0,
+            "h": 48.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 1,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "CompleteNext",
+      "parentName": "CompleteButtons",
+      "components": [
+        {
+          "type": "UiButtonComponent",
+          "fields": {
+            "label": "Next level",
+            "labelStyle": {},
+            "styleRole": "button",
+            "onPressed": [
+              {
+                "kind": "custom:next_level"
+              }
+            ],
+            "colorRole": "primary",
+            "color": null,
+            "borderColor": null,
+            "borderRadius": 10.0,
+            "w": 190.0,
+            "h": 48.0,
+            "layer": 0,
+            "enabled": true
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 190.0,
+            "h": 48.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 1,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    }
+  ]
+}

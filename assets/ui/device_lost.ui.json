@@ -1,0 +1,310 @@
+{
+  "format": 2,
+  "name": "DeviceLost",
+  "entities": [
+    {
+      "name": "DeviceLost",
+      "parentName": null,
+      "components": [
+        {
+          "type": "UiCanvasComponent",
+          "fields": {
+            "designW": 1280.0,
+            "designH": 720.0,
+            "scaleMode": "fit",
+            "safeArea": true,
+            "isScreen": true,
+            "modal": true,
+            "closesOnBack": false,
+            "transition": "fade",
+            "theme": "assets/ui/default.uitheme.json",
+            "sortOrder": 100,
+            "initialFocus": "DeviceLostDrop"
+          }
+        }
+      ]
+    },
+    {
+      "name": "DeviceLostCard",
+      "parentName": "DeviceLost",
+      "components": [
+        {
+          "type": "UiPanelComponent",
+          "fields": {
+            "colorRole": "surface",
+            "color": null,
+            "gradient": [],
+            "borderColor": null,
+            "borderWidth": 1.0,
+            "radius": 16.0,
+            "shadowBlur": 0.0,
+            "blur": 16.0,
+            "image": "",
+            "nineSlice": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            }
+          }
+        },
+        {
+          "type": "UiLayoutComponent",
+          "fields": {
+            "kind": "column",
+            "mainAxis": "start",
+            "crossAxis": "stretch",
+            "spacing": 12.0,
+            "padding": {
+              "l": 24.0,
+              "t": 24.0,
+              "r": 24.0,
+              "b": 24.0
+            },
+            "columns": 3,
+            "tight": false
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "anchored",
+            "anchor": {
+              "minX": 0.5,
+              "minY": 0.5,
+              "maxX": 0.5,
+              "maxY": 0.5
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 520.0,
+            "h": 224.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "DeviceLostTitle",
+      "parentName": "DeviceLostCard",
+      "components": [
+        {
+          "type": "UiTextComponent",
+          "fields": {
+            "textValue": "{lostPlayerName} lost their controller",
+            "style": {
+              "outline": {
+                "color": 4278190080,
+                "width": 0.0
+              }
+            },
+            "styleRole": "title",
+            "w": 472.0,
+            "h": 40.0,
+            "align": "center",
+            "overflow": "visible",
+            "wrap": false,
+            "maxLines": null,
+            "revealSpeed": 0.0,
+            "layer": 0
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 472.0,
+            "h": 40.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "DeviceLostHow",
+      "parentName": "DeviceLostCard",
+      "components": [
+        {
+          "type": "UiTextComponent",
+          "fields": {
+            "textValue": "The game is paused. Plug the controller back in, or connect another one, to carry on.",
+            "style": {},
+            "styleRole": "body",
+            "w": 472.0,
+            "h": 48.0,
+            "align": "center",
+            "overflow": "visible",
+            "wrap": false,
+            "maxLines": null,
+            "revealSpeed": 0.0,
+            "layer": 0
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 472.0,
+            "h": 48.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "DeviceLostGap",
+      "parentName": "DeviceLostCard",
+      "components": [
+        {
+          "type": "UiSpacerComponent",
+          "fields": {
+            "size": 4.0,
+            "expand": false
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 472.0,
+            "h": 4.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "DeviceLostDrop",
+      "parentName": "DeviceLostCard",
+      "components": [
+        {
+          "type": "UiButtonComponent",
+          "fields": {
+            "label": "Play on without them",
+            "labelStyle": {},
+            "styleRole": "button",
+            "onPressed": [
+              {
+                "kind": "custom:drop_lost_player"
+              }
+            ],
+            "colorRole": "primary",
+            "color": null,
+            "borderColor": null,
+            "borderRadius": 10.0,
+            "w": 472.0,
+            "h": 48.0,
+            "layer": 0,
+            "enabled": true
+          }
+        },
+        {
+          "type": "UiSlotComponent",
+          "fields": {
+            "mode": "flow",
+            "anchor": {
+              "minX": 0.0,
+              "minY": 0.0,
+              "maxX": 0.0,
+              "maxY": 0.0
+            },
+            "pivotX": 0.5,
+            "pivotY": 0.5,
+            "offsetX": 0.0,
+            "offsetY": 0.0,
+            "w": 472.0,
+            "h": 48.0,
+            "margin": {
+              "l": 0.0,
+              "t": 0.0,
+              "r": 0.0,
+              "b": 0.0
+            },
+            "flex": 0,
+            "alignSelf": "",
+            "opacity": 1.0,
+            "visible": true,
+            "ignorePointer": false,
+            "heroTag": ""
+          }
+        }
+      ]
+    }
+  ]
+}

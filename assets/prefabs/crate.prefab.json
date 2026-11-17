@@ -1,0 +1,132 @@
+{
+  "formatVersion": 1,
+  "name": "Crate",
+  "sceneFormat": 11,
+  "entities": [
+    {
+      "id": "root",
+      "name": "Crate",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/crate.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "RigidBody2DComponent",
+          "fields": {
+            "bodyType": "dynamic",
+            "mass": 1.2,
+            "layer": 4,
+            "collidesWith": null,
+            "isSensor": false,
+            "friction": 0.7,
+            "restitution": 0.0,
+            "gravityScale": 1.0,
+            "linearDamping": 0.05,
+            "angularDamping": 0.05,
+            "continuousCollision": false,
+            "canSleep": true,
+            "lockRotation": false,
+            "initialVelocity": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "initialAngularVelocity": 0.0,
+            "groupIndex": 0
+          }
+        },
+        {
+          "type": "Collider2DComponent",
+          "fields": {
+            "shape": "box",
+            "size": {
+              "x": 32.0,
+              "y": 32.0
+            },
+            "radius": 32.0,
+            "height": 64.0,
+            "points": [
+              {
+                "dx": -32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": 32.0
+              },
+              {
+                "dx": -32.0,
+                "dy": 32.0
+              }
+            ],
+            "cornerRadius": 0.0,
+            "thickness": 2.0,
+            "loop": false,
+            "offset": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "oneWay": false,
+            "oneWayDirection": "fromAbove",
+            "reflectivity": 0.0,
+            "showDebugOutline": false
+          }
+        },
+        {
+          "type": "ShadowCaster2DComponent",
+          "fields": {
+            "enabled": true,
+            "depth": 8.0
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "main",
+            "layer": 0,
+            "zOrder": 3,
+            "mapLayer": null
+          }
+        }
+      ]
+    }
+  ]
+}
+

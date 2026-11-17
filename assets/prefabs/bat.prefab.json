@@ -1,0 +1,182 @@
+{
+  "formatVersion": 1,
+  "name": "Bat",
+  "sceneFormat": 11,
+  "entities": [
+    {
+      "id": "root",
+      "name": "Bat",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteAnimationComponent",
+          "fields": {
+            "atlasPath": "assets/sprites/bat.json",
+            "clip": "fly",
+            "playOnStart": true,
+            "speed": 1.0,
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "AnimatorComponent",
+          "fields": {
+            "graphPath": "assets/animators/bat.animator.json",
+            "enabled": true,
+            "faceVelocity": true,
+            "applyRootMotion": false
+          }
+        },
+        {
+          "type": "RigidBody2DComponent",
+          "fields": {
+            "bodyType": "dynamic",
+            "mass": 0.5,
+            "layer": 2,
+            "collidesWith": null,
+            "isSensor": false,
+            "friction": 0.5,
+            "restitution": 0.0,
+            "gravityScale": 0.0,
+            "linearDamping": 0.05,
+            "angularDamping": 0.05,
+            "continuousCollision": false,
+            "canSleep": true,
+            "lockRotation": true,
+            "initialVelocity": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "initialAngularVelocity": 0.0,
+            "groupIndex": 0
+          }
+        },
+        {
+          "type": "Collider2DComponent",
+          "fields": {
+            "shape": "box",
+            "size": {
+              "x": 24.0,
+              "y": 14.0
+            },
+            "radius": 32.0,
+            "height": 64.0,
+            "points": [
+              {
+                "dx": -32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": 32.0
+              },
+              {
+                "dx": -32.0,
+                "dy": 32.0
+              }
+            ],
+            "cornerRadius": 0.0,
+            "thickness": 2.0,
+            "loop": false,
+            "offset": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "oneWay": false,
+            "oneWayDirection": "fromAbove",
+            "reflectivity": 0.0,
+            "showDebugOutline": false
+          }
+        },
+        {
+          "type": "VelocityComponent",
+          "fields": {
+            "velocity": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "maxSpeed": 0.0
+          }
+        },
+        {
+          "type": "PatrolEnemyComponent",
+          "fields": {
+            "behaviour": "patrol",
+            "speed": 80.0,
+            "patrolRange": 140.0,
+            "aggroRange": 400.0,
+            "turnAtLedge": false,
+            "contactDamage": 1.0,
+            "invulnerabilitySeconds": 1.0,
+            "stompable": true
+          }
+        },
+        {
+          "type": "HealthComponent",
+          "fields": {
+            "health": 1.0,
+            "maxHealth": 1.0,
+            "isInvulnerable": false
+          }
+        },
+        {
+          "type": "TagComponent",
+          "fields": {
+            "tags": [
+              "enemy"
+            ]
+          }
+        },
+        {
+          "type": "ShadowCaster2DComponent",
+          "fields": {
+            "enabled": true,
+            "depth": 5.0
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "main",
+            "layer": 0,
+            "zOrder": 8,
+            "mapLayer": null
+          }
+        }
+      ]
+    }
+  ]
+}
+

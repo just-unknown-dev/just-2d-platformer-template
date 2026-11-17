@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "atlas": "assets/sprites/bat.json",
+  "entry": "fly",
+  "parameters": [],
+  "states": [
+    {
+      "name": "fly",
+      "x": 300.0,
+      "y": 40.0
+    }
+  ],
+  "transitions": []
+}
