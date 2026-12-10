@@ -5,6 +5,7 @@ import 'package:just_platformer_kit/just_platformer_kit.dart';
 
 import '../audio/game_audio.dart';
 import '../enemies/skeleton_enemies.dart';
+import '../enemies/skeleton_hitbox_system.dart';
 import '../fx/ambient_particles.dart';
 import '../fx/hit_flash.dart';
 import '../fx/level_effects.dart';
@@ -112,6 +113,9 @@ abstract final class GameBoot {
       HitFlashSystem(),
       // Golems slam, flinch and fall limp; a slam shakes the camera.
       SkeletonEnemySystem(brain: engine.camera.brain),
+      // A skeleton's hitboxes hurt: a crab's snapping claws, a tentacle's
+      // tip.
+      SkeletonHitboxSystem(),
       // Particles: the engine's emitters, the level's ambient patches
       // (fireflies, spray, leaves …) and the bursts and lamps the level's
       // events set off.

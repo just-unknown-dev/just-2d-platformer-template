@@ -1,0 +1,32 @@
+{
+  "frames": {
+    "tentacle": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 60,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 60,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 60,
+        "h": 14
+      }
+    }
+  },
+  "meta": {
+    "image": "tentacle.png",
+    "size": {
+      "w": 64,
+      "h": 18
+    },
+    "scale": "1"
+  }
+}

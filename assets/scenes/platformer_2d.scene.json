@@ -246,17 +246,24 @@
           "type": "CameraFramingComponent",
           "fields": {
             "screenX": 0.0,
-            "screenY": 0.08,
+            "screenY": 0.12,
             "deadZoneWidth": 0.1,
-            "deadZoneHeight": 0.16,
+            "deadZoneHeight": 0.02,
             "softZoneWidth": 0.7,
-            "softZoneHeight": 0.7,
+            "softZoneHeight": 0.9,
             "dampingX": 0.35,
-            "dampingY": 0.5,
+            "dampingY": 0.4,
             "lookaheadTime": 0.25,
             "lookaheadSmoothing": 0.3,
             "followX": true,
             "followY": true
+          }
+        },
+        {
+          "type": "CameraPlatformSnapComponent",
+          "fields": {
+            "jumpRoom": 0.45,
+            "fallDamping": 0.12
           }
         },
         {
@@ -444,11 +451,11 @@
               }
             },
             "strokeStyle": {
-              "color": 1946157055,
+              "color": 0,
               "blendMode": "modulate"
             },
             "filled": true,
-            "strokeWidth": 1.0
+            "strokeWidth": 0.0
           }
         },
         {
@@ -13684,6 +13691,13 @@
           }
         },
         {
+          "type": "CameraPlatformSnapComponent",
+          "fields": {
+            "jumpRoom": 0.35,
+            "fallDamping": 0.15
+          }
+        },
+        {
           "type": "CameraTriggerComponent",
           "fields": {
             "width": 736.0,
@@ -14414,7 +14428,7 @@
             "playing": true,
             "flipX": false,
             "tint": null,
-            "scale": 2.0,
+            "scale": 0.5,
             "layer": 0,
             "zOrder": 8,
             "pixelArt": true,
@@ -14632,7 +14646,7 @@
             "playing": true,
             "flipX": false,
             "tint": null,
-            "scale": 2.0,
+            "scale": 0.5,
             "layer": 0,
             "zOrder": 8,
             "pixelArt": true,

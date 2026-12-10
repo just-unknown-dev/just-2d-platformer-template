@@ -1,7 +1,8 @@
 // The ruins' guardian: a mossy stone golem on a 2-D skeleton — parts on
 // bones, its clips made in code as Rig Studio would keep them.
 //
-// Skeleton pixels are art pixels (the component draws them at scale 2).
+// Skeleton pixels are art pixels; the level's Skeleton2DComponent draws
+// them two world units to a pixel (scale 0.5: skeleton pixels per unit).
 // It faces right; +Y is down; the root is the entity's place, the middle
 // of its 40 × 56 collider, so the feet reach 14 below it.
 

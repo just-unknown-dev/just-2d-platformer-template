@@ -9,6 +9,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:just_game_engine/just_game_engine.dart';
+import 'package:just_platformer_kit/just_platformer_kit.dart';
 import 'package:just_2d_platformer_template/game/boot/game_boot.dart';
 
 void main() {
@@ -44,6 +45,8 @@ void main() {
       const EntityTarget.name('Players'),
     );
     expect(camera.hasComponent<CameraFramingComponent>(), isTrue);
+    // …and holds its height through jumps (test/camera_jump_test.dart).
+    expect(camera.hasComponent<CameraPlatformSnapComponent>(), isTrue);
     // Its tile map is a file of its own.
     final map = world.findEntityByName('Level Map')!.getComponent<LevelMapComponent>()!;
     expect(map.mapPath, 'assets/maps/platformer_2d.map.json');

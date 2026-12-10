@@ -1,8 +1,11 @@
 # Just 2D Platformer Template
 
-A 2D platformer starting point for `just_game_engine`, with a level editor — and a level that shows what the engine's 2D side does: **Mossfall Ruins** (`platformer_2d`), in pixel art. Pip the fox runs from a meadow, over a river and a mill, through a crystal cave, past the ruins' stone guardians to a shrine on the summit.
+A 2D platformer starting point for `just_game_engine`, with a level editor — and two levels, in pixel art, that show what the engine's 2D side does:
 
-The game opens straight into the level. A finished level offers Play again — and Next level, once `scenes.json` lists another. Up to four play together.
+- **Mossfall Ruins** (`platformer_2d`): Pip the fox runs from a meadow, over a river and a mill, through a crystal cave, past the ruins' stone guardians to a shrine on the summit.
+- **Tidewrack Cove** (`cove_2d`): a sea cove at sunset whose life is on 2-D skeletons — crabs, tentacles, kelp, jellyfish, a dock crane, gulls and a lighthouse keeper — from the shore, over the docks and through the tide caves to the lighthouse.
+
+The game opens straight into the first level. A finished level offers Play again and Next level (shown while `scenes.json` lists another). Up to four play together.
 
 Its 3D sibling is `just_3d_platformer_template`: a 2.5D side-scroller with the engine's default character on the same engine.
 
@@ -39,7 +42,7 @@ The editor runs in a debug build, so **r** and **R** work on it. A hot reload br
 
 The editor is desktop-only by design: it saves scenes through `dart:io` relative to the working directory, so run it from the project root.
 
-## The level
+## The levels
 
 ### Mossfall Ruins
 
@@ -67,6 +70,29 @@ flutter test integration_test/level_shots_test.dart -d windows   # screenshots o
 ```
 
 The art is drawn in code (`tool/art/`: a pixel kit with the palette, then Pip, the creatures, the props, the tilesets, the backdrops and the golem). A level tool overwrites its scene: edit the scene in the editor, or change the tool and run it again — not both.
+
+### Tidewrack Cove
+
+`assets/scenes/cove_2d.scene.json`, second in `scenes.json`. Its creatures and machines are 2-D skeletons (`assets/skeletons/`, open any in Rig Studio), each showing part of what bones do:
+
+| Part | What it shows |
+|---|---|
+| The shore | The lighthouse keeper: a **look-at** turns its head to Pip, a light rides its lantern bone in a **socket**, the flame is a **flip-book** part. Rockclaw crabs on the rocks: **foot placement** sets their legs on the slopes (left and right legs bend opposite ways, so the right feet are placed by a child entity), **skins** make some blue (`skin: 'default, blue'` wears both), their claws are **hitboxes** the snip clip shows only as they snap shut, and a stomped crab falls limp as a **ragdoll**. A tidepool tentacle — a **bendable mesh** on eight bones — that a **chain IK** curls toward Pip as they come near (its weight is the `playerNear` binding), its tip a hitbox; kelp swaying |
+| The docks | A crane whose arm is a **two-bone IK**: it follows the cargo platform it carries over the water. A ferry raft whose lanterns hang on **spring bones** and swing as it starts and stops. Gulls on the posts watching Pip (look-at) |
+| The tide caves | The light dims; tentacles under a ledge; a pit of urchins crossed on glowing jellyfish — bouncy platforms whose mesh tentacles trail on spring bones as they bob; a camera zone that pulls back to show them |
+| The lighthouse cliff | Crabs on the climb, the evening coming on, the lighthouse and its lamp, the goal |
+
+The game side is small: `lib/game/enemies/skeleton_hitbox_system.dart` hurts a player inside any box part a skeleton shows now, and `GameExtension` adds the `playerNear` animator binding. Making it again:
+
+```bash
+flutter test tool/make_cove_tilesets.dart   # the shore tileset
+flutter test tool/make_cove_sprites.dart    # the skeletons, their atlases and animators, the props and backdrops
+flutter test tool/make_cove_level.dart      # the level and its tile map (uses the first level's materials and prefabs)
+flutter test tool/art/cove_rig_preview_test.dart   # the skeletons posed, in build/preview/
+flutter test integration_test/cove_shots_test.dart -d windows   # screenshots of the cove, in build/shots/
+```
+
+The skeletons are drawn and rigged in `tool/art/cove/` with `tool/art/rig_kit.dart` (parts, atlases, bendable strips, hitboxes, keys). A Skeleton2DComponent's `scale` is skeleton pixels per world unit: both levels use 0.5, two world units to an art pixel.
 
 ## The Level Designer
 
@@ -332,7 +358,8 @@ assets/audio/            the sounds, made by tool/make_sounds.dart
 assets/project/          the project's tags and physics layers
 assets/prefabs/          prefabs (.prefab.json): coins, gems, slimes, bats, crates, lanterns
 assets/animators/        animator graphs (.animator.json)
-assets/skeletons/        2-D skeletons (.skeleton2d.json): the golem
+assets/skeletons/        2-D skeletons (.skeleton2d.json): the golem, and the cove's crab,
+                         tentacle, kelp, jellyfish, crane, lantern, keeper and gull
 tool/                    the tools that make the art, the sounds and the level
 lib/
   main.dart              ships
@@ -351,7 +378,7 @@ lib/
     ui/                  what the screens may read, do and place
     audio/               the play's sounds (GameAudioSystem)
     fx/                  the hit flash, ambient particles, the level's bursts and lamps
-    enemies/             the golems (2-D skeletal enemies)
+    enemies/             the 2-D skeletal enemies: golems slam, skeletons' hitboxes hurt
 packages/{category}/{name}/  content the Asset Store installs (art, sound)
 plugins/{category}/{name}/   plugins the Asset Store installs
 pubspec_overrides.yaml   every Just package and plugin, from the workspace's checkouts

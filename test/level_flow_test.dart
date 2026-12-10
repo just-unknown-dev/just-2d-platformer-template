@@ -76,12 +76,12 @@ void main() {
     expect(screens().isOpen('Complete'), isFalse);
   });
 
-  test('one level: Complete offers Play again, and no Next level', () async {
+  test('two levels: Complete offers Play again and Next level', () async {
     finish();
     expect(screens().isOpen('Complete'), isTrue);
     expect(engine.isPaused, isTrue);
     expect(element('CompleteAgain')!.getComponent<UiSlotComponent>()!.visible, isTrue);
-    expect(element('CompleteNext')!.getComponent<UiSlotComponent>()!.visible, isFalse);
+    expect(element('CompleteNext')!.getComponent<UiSlotComponent>()!.visible, isTrue);
 
     await press('custom:restart');
     expect(session.scene, 'platformer_2d');
@@ -89,10 +89,12 @@ void main() {
     expect(engine.isPaused, isFalse);
   });
 
-  test('Next level goes round to the first after the last', () async {
+  test('Next level goes on to the cove, and round to the first after it', () async {
+    await press('custom:next_level');
+    expect(session.scene, 'cove_2d');
+    expect(screens().isOpen('Complete'), isFalse);
     await press('custom:next_level');
     expect(session.scene, 'platformer_2d');
-    expect(screens().isOpen('Complete'), isFalse);
   });
 
   test('the Complete screen has its two buttons', () {

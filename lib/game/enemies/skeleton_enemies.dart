@@ -4,6 +4,7 @@ import 'package:just_game_engine/just_game_engine.dart';
 import 'package:just_platformer_kit/just_platformer_kit.dart';
 
 import '../boot/collision_layers.dart';
+import 'hurt_player.dart';
 
 /// What the 2-D skeletal enemies (the ruins' golems) do beyond the kit's
 /// patrol: a golem slams its fists down (its animator's `attack` trigger,
@@ -14,6 +15,10 @@ import '../boot/collision_layers.dart';
 /// behind — a copy of its skeleton that goes limp, thrown away from
 /// whoever stomped it, gone after [bodySeconds]. The kit removes the enemy
 /// itself.
+///
+/// An enemy whose skeleton has hitboxes (box parts — the cove's crabs)
+/// strikes with those instead: its attack clip shows them as it lands and
+/// SkeletonHitboxSystem does the hurting, so there is no slam here.
 class SkeletonEnemySystem extends System {
   /// [brain] shakes the camera when a slam lands; without one nothing
   /// shakes.
@@ -94,7 +99,7 @@ class SkeletonEnemySystem extends System {
         }
         golem.getComponent<AnimatorComponent>()!.setTrigger('attack');
         _cooldown[golem] = swingEvery;
-        _slams[golem] = slamDelay;
+        if (!_hasHitboxes(golem)) _slams[golem] = slamDelay;
         break;
       }
     });
@@ -139,22 +144,19 @@ class SkeletonEnemySystem extends System {
       if (p == null || control == null || !control.isGrounded) continue;
       final ahead = (p.x - at.x) * facing;
       if (ahead < 0 || ahead > slamReach || (p.y - at.y).abs() > 40) continue;
-      if (control.invulnerabilityTimer > 0) continue;
-      final health = player.getComponent<HealthComponent>();
-      if (health != null && health.isInvulnerable) continue;
-      final fatal = health != null && health.health <= 1;
-      health?.damage(1);
-      control.invulnerabilityTimer = 1;
-      player.getComponent<VelocityComponent>()?.setVelocityXY(facing * 420, -480);
-      world.events.fire(
-        EntityDamagedEvent(
-          entity: player,
-          amount: 1,
-          sourceEntity: golem,
-          wasFatal: fatal,
-        ),
-      );
+      hurtPlayer(world, player, source: golem, away: facing.toDouble());
     }
+  }
+
+  /// Whether [enemy]'s skeleton has box parts in any skin.
+  static bool _hasHitboxes(Entity enemy) {
+    final file = enemy.getComponent<Skeleton2DComponent>()?.instance?.data.file;
+    if (file == null) return false;
+    return file.skins.any(
+      (skin) => skin.attachments.values.any(
+        (byName) => byName.values.any((a) => a.kind == Attachment2DKind.box),
+      ),
+    );
   }
 
   /// A stomped golem's body: its skeleton again, going limp where it

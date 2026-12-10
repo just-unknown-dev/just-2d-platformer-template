@@ -320,16 +320,22 @@ void _setting() {
   _add('MainCamera', [
     _at(_cx(4), _gy(0) - 80),
     VirtualCameraComponent(follow: const EntityTarget.name('Players'), zoom: 2),
+    // Pip sits a little below the middle, room above for jumps; the
+    // lookahead leads only sideways (the platform snap owns the vertical).
     CameraFramingComponent(
-      screenY: 0.08,
+      screenY: 0.12,
       deadZoneWidth: 0.1,
-      deadZoneHeight: 0.16,
+      deadZoneHeight: 0.02,
       softZoneWidth: 0.7,
-      softZoneHeight: 0.7,
+      softZoneHeight: 0.9,
       dampingX: 0.35,
-      dampingY: 0.5,
+      dampingY: 0.4,
       lookaheadTime: 0.25,
     ),
+    // The camera holds its height through a jump: it rises only when Pip
+    // gets near the top of the screen (a double jump, a spring), follows
+    // a fall quickly, and settles on the ground Pip lands on.
+    CameraPlatformSnapComponent(jumpRoom: 0.45, fallDamping: 0.12),
     CameraConfinerComponent(boundsName: 'LevelBounds'),
     CameraGroupFramingComponent(padding: 0.3, minZoom: 1.3, maxZoom: 2),
     CameraImpulseListenerComponent(),
@@ -359,6 +365,9 @@ void _setting() {
     _at(860, -330),
     Circle2DComponent(
       radius: 90,
+      // A glow, no outline (a circle's default is a faint white ring).
+      strokeStyle: const ShapePaintStyle(color: Color(0x00000000)),
+      strokeWidth: 0,
       fillStyle: const ShapePaintStyle(
         color: Color(0xFFFFFFFF),
         gradient: ShapeGradient.radial(
@@ -878,7 +887,9 @@ void _ruins() {
 void _golem(num cx, int row, {double range = 96}) {
   _add(_n('Golem'), [
     _at(_cx(cx), _gy(row) - 28),
-    Skeleton2DComponent(skeleton: 'assets/skeletons/golem.skeleton2d.json', scale: 2, pixelArt: true, zOrder: 8),
+    // Half a world unit to a skeleton pixel: drawn two world units to an
+    // art pixel, like every sprite in the level.
+    Skeleton2DComponent(skeleton: 'assets/skeletons/golem.skeleton2d.json', scale: 0.5, pixelArt: true, zOrder: 8),
     AnimatorComponent(graphPath: 'assets/animators/golem.animator.json', faceVelocity: true),
     // An ink outline round its parts, so stone reads against stone.
     Material2DComponent(material: Materials2D.golemRune),

@@ -1,0 +1,52 @@
+{
+  "frames": {
+    "link": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 8,
+        "h": 5
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 5
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 5
+      }
+    },
+    "lantern": {
+      "frame": {
+        "x": 12,
+        "y": 2,
+        "w": 14,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 11
+      }
+    }
+  },
+  "meta": {
+    "image": "hanging_lantern.png",
+    "size": {
+      "w": 28,
+      "h": 15
+    },
+    "scale": "1"
+  }
+}

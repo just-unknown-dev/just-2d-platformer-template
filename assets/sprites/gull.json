@@ -1,0 +1,112 @@
+{
+  "frames": {
+    "gull_legs": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 6,
+        "h": 5
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 5
+      },
+      "sourceSize": {
+        "w": 6,
+        "h": 5
+      }
+    },
+    "gull_tail": {
+      "frame": {
+        "x": 10,
+        "y": 2,
+        "w": 7,
+        "h": 5
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 5
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 5
+      }
+    },
+    "gull_body": {
+      "frame": {
+        "x": 19,
+        "y": 2,
+        "w": 15,
+        "h": 9
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 15,
+        "h": 9
+      },
+      "sourceSize": {
+        "w": 15,
+        "h": 9
+      }
+    },
+    "gull_wing": {
+      "frame": {
+        "x": 36,
+        "y": 2,
+        "w": 9,
+        "h": 5
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 5
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 5
+      }
+    },
+    "gull_head": {
+      "frame": {
+        "x": 47,
+        "y": 2,
+        "w": 11,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 8
+      }
+    }
+  },
+  "meta": {
+    "image": "gull.png",
+    "size": {
+      "w": 60,
+      "h": 13
+    },
+    "scale": "1"
+  }
+}

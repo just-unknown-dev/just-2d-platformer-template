@@ -1,0 +1,112 @@
+{
+  "frames": {
+    "bell": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 26,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 15
+      }
+    },
+    "tentacleA": {
+      "frame": {
+        "x": 30,
+        "y": 2,
+        "w": 16,
+        "h": 5
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 5
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 5
+      }
+    },
+    "tentacleB": {
+      "frame": {
+        "x": 48,
+        "y": 2,
+        "w": 16,
+        "h": 5
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 5
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 5
+      }
+    },
+    "tentacleC": {
+      "frame": {
+        "x": 66,
+        "y": 2,
+        "w": 16,
+        "h": 5
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 5
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 5
+      }
+    },
+    "tentacleD": {
+      "frame": {
+        "x": 84,
+        "y": 2,
+        "w": 16,
+        "h": 5
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 5
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 5
+      }
+    }
+  },
+  "meta": {
+    "image": "jellyfish.png",
+    "size": {
+      "w": 102,
+      "h": 19
+    },
+    "scale": "1"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "format": 3,
+  "orientation": "orthogonal",
+  "tileWidth": 32,
+  "tileHeight": 32,
+  "tilesets": [
+    "assets/tilesets/shore.tileset.json",
+    "assets/tilesets/cave.tileset.json"
+  ],
+  "nextLayerId": 6,
+  "layers": [
+    {
+      "id": 1,
+      "name": "Back",
+      "tint": 4287269544,
+      "layerId": "background",
+      "layer": -100,
+      "cells": {
+        "7,-1": "eJxjIBHYMSig4FH9o/pH9Q9d/QDxlBeB",
+        "8,-1": "eJyzY1BgGMWjeBSPTAwAiwReAQ==",
+        "9,-1": "eJyzY1BgGMWjeBSPTAwAiwReAQ==",
+        "10,-1": "eJyzY1BgGMWjeBSPTAwAiwReAQ==",
+        "7,0": "eJxjIBHYMSig4JGmfxSMguEEAA/sBeE=",
+        "8,0": "eJyzY1BgGMl4FIyCkQwAZ84XgQ==",
+        "9,0": "eJyzY1BgGMl4FIyCkQwAZ84XgQ==",
+        "10,0": "eJyzY1BgGMl4FIyCkQwAZ84XgQ=="
+      }
+    },
+    {
+      "id": 2,
+      "name": "Ground",
+      "layerId": "main",
+      "layer": 0,
+      "collides": true,
+      "cells": {
+        "-1,-3": "eJxjGAWjYBQQDfgYBBj0kTCpQIBBgMENCQ+0fgClxwRC",
+        "0,-3": "eJxjGAWjYAQDfQYBBjUGAbL1uzEIMDgNYf0Ab18Cbg==",
+        "7,-3": "eJxjGAWjgADgYxBg0IdicoAAgwCDGxSP6h9c+gHPXwYx",
+        "14,-3": "eJxjGAWjAA3wMQgw6GPBagwCROkXYBBgcMOCnUb1Dzr9ANx5EHA=",
+        "-1,-2": "eJxjIBEIMAgwuCHhUf2j+kf1D139AJr+EiE=",
+        "0,-2": "eJxzYxBgcGIQYCAXjOof1T+qf+jqBwA8ygqB",
+        "7,-2": "eJxjIAIIMAgwuEExOWBU/6j+Uf2DUz8AC/cMwQ==",
+        "14,-2": "eJxjwAIEGAQY3LBgJwYBbMpH9Y/qH9U/RPUDANRtIgE=",
+        "-1,-1": "eJxjIBEIMAgwuCHhUf2j+kf1D139AJr+EiE=",
+        "0,-1": "eJxzYxBgcGIQYCAXjOof1T+qf+jqBwA8ygqB",
+        "1,-1": "eJxjGAWjYBQMCcDOIMCgj4aRASeDAAMXFjUwbMggwOCGhgGg0ARa",
+        "2,-1": "eJxjGAWjYBSQDEQYBBhEGQQoNoeDQjNcGQQoMgMAYrQAzw==",
+        "3,-1": "eJxjGAWjYAQDUQYBBlkGgYF2xoABAFUMAFM=",
+        "7,-1": "eJxjIAIIMAgwuEExOWBU/+DQ70Khficy9bMwCDBYMAgwGJGpfxTQDgAATqMHxQ==",
+        "11,-1": "eJxjGAWjYAQCEQYBBlEGgYF2BlGAnUGAQR8HJkaPIYMAgxsODAD/bAS1",
+        "12,-1": "eJxjGAWjgIaAk0GAgYtBgEEfB4YBPhzyhgwCDG54sCiDAIMsgwAY4lOHC8PAQOkn1p+0wgCcyh3r",
+        "13,-1": "eJxjGAUogI9BgEGfBIwOBBgEGNxIwCIMAgyiUCwL1k2afkrtp1Q/engYkqh/FA8sBgDlnTfm",
+        "14,-1": "eJxjwAIEGAQY3LBgJwYBbMqHtH59BgEMbEiCfmzqcOFR/aP6B5t+AEZWOCk=",
+        "-1,0": "eJxjIBEIMAgwuCHhUf2j+keSfhYGAQYLJDzUAQB6Lw6F",
+        "0,0": "eJxzYxBgcGUQYNAnE7uN4lE8hLEFhXioAwDMKEO+",
+        "1,0": "eJzTZxBggGFDBgEGt1E8ikcQtqAQD3UAAEesRKc=",
+        "2,0": "eJxzYxBgcGUQYNBnEGBQYxBgwAX4oGrQsRsSdsKjXwBNLTZMqX5XHG4EYUMi9I/ikYctKMRDHQAAquA8/g==",
+        "3,0": "eJzTZxBgIBarMQgwiDAIMIgiYTcSsBODAAM6GEn6XbGEKSn6RzH1sQWFeKgDAEfUPVI=",
+        "4,0": "eJwTZRBgIIRlGQQYRgF2oM8gQBF2G8UDii0oxEMdAADLcCor",
+        "5,0": "eJxjgAIRBgEGUSKxLIMAwyiAAH0GAYqw2ygeUGxBIR7qAADUwyp0",
+        "6,0": "eJxjwAFEGAQYRInAIx3oMwhQhN1G8YBiCwrxUAcAhfgqIg==",
+        "7,0": "eJwTZRBggGFZBgEGPgYBBn08mBAQYBBgcMODh5t+9PAxJFE/PrWj+mmv34JBgCQ83AAApv8rgw==",
+        "11,0": "eJzTZxBgwIYNGQQY3EbxKB7m2IJCPNQBADjpRGI=",
+        "12,0": "eJxzYxBgGMWjeKRiCwrxUAcAratFAQ==",
+        "13,0": "eJxzYxBgGMWjeKRiCwrxUAcAratFAQ==",
+        "14,0": "eJxzYxBgIBY7MQgwoINR/aP6h7J+CwYBorERFv1DHQAAZpsziw=="
+      }
+    },
+    {
+      "id": 3,
+      "name": "Cave Ground",
+      "layerId": "main",
+      "layer": 0,
+      "collides": true,
+      "material": "assets/materials/cave_rock.material2d.json",
+      "castShadows": true,
+      "shadowDepth": 14.0,
+      "cells": {
+        "7,-3": "eJxjGAWjgASgz6CAgkkFbgwKKHhU/8DqBwD/fgxl",
+        "8,-3": "eJxjGAUjGugzKFCE3UbxkMYAl/AxkQ==",
+        "9,-3": "eJxjGAUjGugzKFCE3UbxkMYAl/AxkQ==",
+        "10,-3": "eJxjGAUjGugzKJCN1RgUGNwowE6j+gdcPwBynDFs",
+        "7,-2": "eJxjIBG4MSig4FH9o/pH9Q9d/QDF0BmB",
+        "8,-2": "eJxzY1BgGMWjeBSPHOzCoMBgAcUAmzRl4w==",
+        "9,-2": "eJxzY1BgGMWjeBQPTWxBAbZlUGAAAH5IZSY=",
+        "10,-2": "eJxzY1BgIBc7UaB3VP+o/lH9A68fACL0ZcE=",
+        "7,-1": "eJxjIBG4MSig4FH9Q0u/BYMCCh4FIxsAALNsDIk=",
+        "8,-1": "eJxzY1BgIBU7MSgwwMCo/oHVb8GgQDI2QtI/ClABJ4MCAxcSFhrmYQUAl/sslA==",
+        "9,-1": "eJxjoAAIMChQon1U/wDrZ6FQ/ygY+gAAQAwBdQ==",
+        "10,-1": "eJxzY1BgIBc7UaB3VD919FtQgI0YFBhGwcgGABSRMf8=",
+        "7,0": "eJxjIBHoMyigYFKBG4MCCh7VP6p/KOm3YFBAwUMdAADeCxQl",
+        "8,0": "eJzTZ1BgAGE1BgUGfIAPqg5drRuDAhg7EdAvAFUHUysMxeTod0VyCzYxbNgQSe0oHsUwbEEhHuoAAN7zRj8=",
+        "9,0": "eJxjoADwMSgwCFOABRgUGPQpwIYMCgxuo3gUU4AtKMRDHQAACBhHLg==",
+        "10,0": "eJzTZ1BgoAS7jeJRPISxBYV4qAMA+kJQkQ=="
+      }
+    },
+    {
+      "id": 4,
+      "name": "Decor",
+      "layerId": "main",
+      "layer": 0,
+      "zOrder": -2,
+      "cells": {
+        "7,-3": "eJxjGAUjDpgyKAy0E0bBIAEAsbwAVg==",
+        "8,-3": "eJxjGAVDGpgxKJCk3oRE9aNgeAMAck8Aqw==",
+        "10,-3": "eJxjGAVDHpgyKGCImaGJmWBRMwpGAQAqmgEA",
+        "0,-1": "eJxjGAWjYBQMC6DNIIDCN0Xj2yHxTaBsACFoARM=",
+        "1,-1": "eJxjGAWjYBTQFZgyCBBU4wBVY0yEWjMi1OACAHNEAR8=",
+        "2,-1": "eJxjGAWjYBQMC2DHIIBX3h4qb4akDgAc7ADk",
+        "3,-1": "eJxjGAWjYBQMC6DNIABnmyKxTZDY6AAAIdQAxQ==",
+        "7,-1": "eJxjGAWjgAxgzKAw0E4YBXiAGYMAnG2MxEYHAKmcAN0=",
+        "8,-1": "eJxjGAUjHhgzKFBV3SgYOgAAP/8Apw==",
+        "10,-1": "eJxjGAUjGhgzKFDEHwVDGwAAe/4BTQ==",
+        "11,-1": "eJxjGAWjYBTQBTgwCJCsx5hIPaZQdXYk2gEAaJgBJw==",
+        "12,-1": "eJxjGAWjgARgyiAApu2gNDIwQxLTxiI/CgYfAADkfwEV",
+        "13,-1": "eJxjGIbAjEEAznZAYpsisUfBKBgFDAwAsCoA3A==",
+        "14,-1": "eJxjGGZAm0FgoJ0wCkbBkAEAv/AAPA=="
+      }
+    },
+    {
+      "id": 5,
+      "name": "Water",
+      "opacity": 0.85,
+      "layerId": "foreground",
+      "layer": 100,
+      "collides": true,
+      "material": "assets/materials/river.material2d.json",
+      "cells": {
+        "2,0": "eJxjQAMKDAJYMbFAi0EAK6aX/lEwCkYB8QAA+ZMD2Q==",
+        "3,0": "eJxjoDNQYBBAwaQCLQYBFDzU9I+CUTCYAADtRgN5",
+        "4,0": "eJxjoBAoMAhQhLWGOB4Fo2AoAwD2VA3h",
+        "5,0": "eJxjoBAoMAhQhLWGOB4Fo2AoAwD2VA3h",
+        "6,0": "eJxjoBAoMAhQhLWGOB4Fo2AoAwD2VA3h",
+        "7,0": "eJxjoBAoMAigYFKBFoMACh5q+kfBKBjKAACT1QN5",
+        "8,0": "eJxjQAJyDAo4MTFAg0EBJ6aH/lEwCkYBaQAAhrwFow=="
+      }
+    }
+  ]
+}

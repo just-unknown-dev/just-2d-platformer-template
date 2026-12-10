@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "atlas": "assets/sprites/hanging_lantern.json",
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "c1",
+      "parent": "root",
+      "rotation": 90.0,
+      "length": 6.0
+    },
+    {
+      "name": "c2",
+      "parent": "c1",
+      "x": 6.0,
+      "length": 6.0
+    },
+    {
+      "name": "c3",
+      "parent": "c2",
+      "x": 6.0,
+      "length": 6.0
+    },
+    {
+      "name": "c4",
+      "parent": "c3",
+      "x": 6.0,
+      "length": 6.0
+    },
+    {
+      "name": "lamp",
+      "parent": "c4",
+      "x": 6.0,
+      "length": 10.0
+    }
+  ],
+  "slots": [
+    {
+      "name": "link1",
+      "bone": "c1",
+      "attachment": "link"
+    },
+    {
+      "name": "link2",
+      "bone": "c2",
+      "attachment": "link"
+    },
+    {
+      "name": "link3",
+      "bone": "c3",
+      "attachment": "link"
+    },
+    {
+      "name": "link4",
+      "bone": "c4",
+      "attachment": "link"
+    },
+    {
+      "name": "lantern",
+      "bone": "lamp",
+      "attachment": "lantern"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "link1": {
+          "link": {
+            "image": "link",
+            "x": 3.0
+          }
+        },
+        "link2": {
+          "link": {
+            "image": "link",
+            "x": 3.0
+          }
+        },
+        "link3": {
+          "link": {
+            "image": "link",
+            "x": 3.0
+          }
+        },
+        "link4": {
+          "link": {
+            "image": "link",
+            "x": 3.0
+          }
+        },
+        "lantern": {
+          "lantern": {
+            "image": "lantern",
+            "x": 7.0
+          }
+        }
+      }
+    }
+  ]
+}

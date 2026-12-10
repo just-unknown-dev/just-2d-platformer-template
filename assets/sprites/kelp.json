@@ -1,0 +1,32 @@
+{
+  "frames": {
+    "kelp": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 54,
+        "h": 10
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 54,
+        "h": 10
+      },
+      "sourceSize": {
+        "w": 54,
+        "h": 10
+      }
+    }
+  },
+  "meta": {
+    "image": "kelp.png",
+    "size": {
+      "w": 58,
+      "h": 14
+    },
+    "scale": "1"
+  }
+}

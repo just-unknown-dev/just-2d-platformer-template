@@ -1,5 +1,6 @@
 {
   "scenes": [
-    "platformer_2d"
+    "platformer_2d",
+    "cove_2d"
   ]
 }

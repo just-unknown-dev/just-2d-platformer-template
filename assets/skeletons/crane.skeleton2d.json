@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "atlas": "assets/sprites/crane.json",
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "mast",
+      "parent": "root",
+      "rotation": -90.0,
+      "length": 50.0
+    },
+    {
+      "name": "boom",
+      "parent": "mast",
+      "x": 50.0,
+      "rotation": 80.0,
+      "length": 70.0
+    },
+    {
+      "name": "jib",
+      "parent": "boom",
+      "x": 70.0,
+      "rotation": 40.0,
+      "length": 66.0
+    }
+  ],
+  "slots": [
+    {
+      "name": "weight",
+      "bone": "mast",
+      "attachment": "weight"
+    },
+    {
+      "name": "mast",
+      "bone": "mast",
+      "attachment": "mast"
+    },
+    {
+      "name": "jib",
+      "bone": "jib",
+      "attachment": "jib"
+    },
+    {
+      "name": "boom",
+      "bone": "boom",
+      "attachment": "boom"
+    },
+    {
+      "name": "pulley top",
+      "bone": "boom",
+      "attachment": "pulley"
+    },
+    {
+      "name": "pulley elbow",
+      "bone": "jib",
+      "attachment": "pulley"
+    },
+    {
+      "name": "pulley tip",
+      "bone": "jib",
+      "attachment": "pulley"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "weight": {
+          "weight": {
+            "image": "weight",
+            "x": 34.0,
+            "y": -9.0,
+            "rotation": 90.0
+          }
+        },
+        "mast": {
+          "mast": {
+            "image": "mast",
+            "x": 26.0
+          }
+        },
+        "jib": {
+          "jib": {
+            "image": "jib",
+            "x": 33.0
+          }
+        },
+        "boom": {
+          "boom": {
+            "image": "boom",
+            "x": 35.0
+          }
+        },
+        "pulley top": {
+          "pulley": {
+            "image": "pulley",
+            "rotation": 10.000000000000005
+          }
+        },
+        "pulley elbow": {
+          "pulley": {
+            "image": "pulley",
+            "rotation": -29.999999999999996
+          }
+        },
+        "pulley tip": {
+          "pulley": {
+            "image": "pulley",
+            "x": 66.0,
+            "y": 3.552713678800502e-15,
+            "rotation": -29.999999999999996
+          }
+        }
+      }
+    }
+  ],
+  "clips": {
+    "idle": {
+      "duration": 3.0,
+      "bones": {
+        "mast": {
+          "rotate": [
+            [
+              0.0,
+              0.0,
+              0.25,
+              0.0,
+              0.75,
+              1.0
+            ],
+            [
+              0.375,
+              0.28284271247461906,
+              0.25,
+              0.0,
+              0.75,
+              1.0
+            ],
+            [
+              0.75,
+              0.4,
+              0.25,
+              0.0,
+              0.75,
+              1.0
+            ],
+            [
+              1.125,
+              0.28284271247461906,
+              0.25,
+              0.0,
+              0.75,
+              1.0
+            ],
+            [
+              1.5,
+              4.898587196589413e-17,
+              0.25,
+              0.0,
+              0.75,
+              1.0
+            ],
+            [
+              1.875,
+              -0.282842712474619,
+              0.25,
+              0.0,
+              0.75,
+              1.0
+            ],
+            [
+              2.25,
+              -0.4,
+              0.25,
+              0.0,
+              0.75,
+              1.0
+            ],
+            [
+              2.625,
+              -0.28284271247461906,
+              0.25,
+              0.0,
+              0.75,
+              1.0
+            ],
+            [
+              3.0,
+              -9.797174393178826e-17,
+              0.25,
+              0.0,
+              0.75,
+              1.0
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
