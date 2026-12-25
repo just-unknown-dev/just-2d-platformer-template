@@ -21,6 +21,22 @@ void main() {
     final errors = validateAsset(asset).where((i) => i.isError);
     expect(errors, isEmpty, reason: errors.join('\n'));
     expect(findBindingConflicts(asset), isEmpty);
+    // A binding with no control is an empty row on the Controls screen.
+    for (final map in asset.maps) {
+      for (final action in map.actions) {
+        for (final binding in action.bindings) {
+          final paths = switch (binding) {
+            ControlBindingDef(:final path) => [path],
+            CompositeBindingDef(:final parts) => [for (final p in parts) p.path],
+          };
+          expect(
+            paths,
+            everyElement(isNotEmpty),
+            reason: '${map.name}/${action.name} ${binding.id}',
+          );
+        }
+      }
+    }
   });
 
   test('it is shipped: the pubspec lists its folder', () {

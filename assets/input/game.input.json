@@ -178,7 +178,7 @@
                 {
                   "id": "b11",
                   "part": "left",
-                  "path": "<Keyboard>/q"
+                  "path": "<Keyboard>/leftArrow"
                 },
                 {
                   "id": "b12",
@@ -230,13 +230,6 @@
               "path": "<Keyboard>/z"
             },
             {
-              "id": "b19",
-              "groups": [
-                "KeyboardMouse"
-              ],
-              "path": ""
-            },
-            {
               "id": "b20",
               "groups": [
                 "Gamepad"
@@ -256,13 +249,6 @@
                 "KeyboardMouse"
               ],
               "path": "<Keyboard>/l"
-            },
-            {
-              "id": "b47",
-              "groups": [
-                "KeyboardMouse"
-              ],
-              "path": ""
             }
           ]
         }

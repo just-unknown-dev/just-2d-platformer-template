@@ -335,10 +335,10 @@ void main() {
       InputTester(engine.input).tap(PhysicalKeyboardKey.keyW); // player 1 plays
       await push(tester, engine, key, 'Controls');
 
-      // A row per binding in their scheme: Space, Z and K all jump.
+      // A row per binding in their scheme: Space, Z and L all jump.
       expect(find.text('Jump'), findsNWidgets(3));
       expect(find.text('Space'), findsOneWidget);
-      expect(find.text('K'), findsOneWidget);
+      expect(find.text('L'), findsOneWidget);
       expect(
         find.text('Move Up'),
         findsNWidgets(2),
