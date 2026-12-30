@@ -9,14 +9,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.7.0"
-  asn1lib:
-    dependency: transitive
-    description:
-      name: asn1lib
-      sha256: "9a8f69025044eb466b9b60ef3bc3ac99b4dc6c158ae9c56d25eeccf5bc56d024"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.6.5"
   async:
     dependency: transitive
     description:
@@ -113,14 +105,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.20.0"
-  encrypt:
-    dependency: transitive
-    description:
-      name: encrypt
-      sha256: "62d9aa4670cc2a8798bab89b39fc71b6dfbacf615de6cf5001fb39f7e4a996a2"
-      url: "https://pub.dev"
-    source: hosted
-    version: "5.0.3"
   fake_async:
     dependency: transitive
     description:
@@ -352,7 +336,7 @@ packages:
       path: "../../JustGameEngine/just_game_engine_workspace/packages/just_audio_engine"
       relative: true
     source: path
-    version: "2.0.0"
+    version: "2.2.0"
   just_box_2d:
     dependency: "direct overridden"
     description:
@@ -366,7 +350,7 @@ packages:
       path: "../../JustGameEngine/just_game_engine_workspace/packages/just_colours"
       relative: true
     source: path
-    version: "0.2.0"
+    version: "0.2.1"
   just_core_cli:
     dependency: "direct dev"
     description:
@@ -382,13 +366,12 @@ packages:
     source: path
     version: "0.3.0"
   just_database:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: just_database
-      sha256: "797689a4762f4d8d9f06cf0f98abbc83d11142ce22c5e4b41842cae2fa110ef8"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.4.2"
+      path: "../../JustGameEngine/just_game_engine_workspace/packages/just_database"
+      relative: true
+    source: path
+    version: "2.0.0"
   just_debugger:
     dependency: "direct overridden"
     description:
@@ -424,28 +407,28 @@ packages:
       path: "../../JustGameEngine/just_game_engine_workspace/packages/just_game_engine"
       relative: true
     source: path
-    version: "2.1.0"
+    version: "2.2.0"
   just_game_engine_cli:
     dependency: "direct dev"
     description:
       path: "../../JustGameEngine/just_game_engine_workspace/packages/just_game_engine_cli"
       relative: true
     source: path
-    version: "0.3.0"
+    version: "0.3.1"
   just_game_engine_editor:
     dependency: "direct dev"
     description:
       path: "../../JustGameEngine/just_game_engine_workspace/packages/just_game_engine_editor"
       relative: true
     source: path
-    version: "0.2.0"
+    version: "0.2.1"
   just_game_engine_formats:
     dependency: "direct overridden"
     description:
       path: "../../JustGameEngine/just_game_engine_workspace/packages/just_game_engine_formats"
       relative: true
     source: path
-    version: "0.4.0"
+    version: "0.4.2"
   just_gamepads:
     dependency: "direct overridden"
     description:
@@ -459,14 +442,14 @@ packages:
       path: "../../JustGameEngine/just_game_engine_workspace/packages/just_graphics_engine"
       relative: true
     source: path
-    version: "0.2.0"
+    version: "0.3.0"
   just_input_editor:
     dependency: "direct dev"
     description:
       path: "../../JustGameEngine/just_game_engine_workspace/plugins/just_input_editor"
       relative: true
     source: path
-    version: "0.2.1-beta.1"
+    version: "0.3.0-beta.1"
   just_inputs:
     dependency: "direct main"
     description:
@@ -480,22 +463,22 @@ packages:
       path: "../../JustGameEngine/just_game_engine_workspace/packages/just_jolt"
       relative: true
     source: path
-    version: "0.3.0"
+    version: "0.4.0"
   just_memory:
     dependency: transitive
     description:
       name: just_memory
-      sha256: "057fc762e1c7cb64fdd6654264a8f1e8fff86ecb04541ff610c87f5ac9ace99d"
+      sha256: e5ad1695c1b40059206f9b0cea5f600d8e829b76bcd37fac775b15b3379a58d0
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.0"
+    version: "0.2.0"
   just_physics_engine:
     dependency: "direct overridden"
     description:
       path: "../../JustGameEngine/just_game_engine_workspace/packages/just_physics_engine"
       relative: true
     source: path
-    version: "2.1.0"
+    version: "2.2.0"
   just_platformer_kit:
     dependency: "direct main"
     description:
@@ -514,10 +497,10 @@ packages:
     dependency: "direct main"
     description:
       name: just_signals
-      sha256: "611dfbccfcdf373deb2c6e6796d4038243fae598aaaba0929cad6445d35e802a"
+      sha256: a3bd98e8e817503db37fb05f58827b776bef1b52e6608aad4f0dd62fd93af15a
       url: "https://pub.dev"
     source: hosted
-    version: "1.0.2"
+    version: "2.0.0"
   just_sprite_editor:
     dependency: "direct dev"
     description:
@@ -526,13 +509,12 @@ packages:
     source: path
     version: "0.2.0-beta.1"
   just_storage:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: just_storage
-      sha256: "3f8ece6df297eb8ebf60dca0588efc2a0ad2fbd23ee59a6fb443b871811b6106"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.2.1"
+      path: "../../JustGameEngine/just_game_engine_workspace/packages/just_storage"
+      relative: true
+    source: path
+    version: "2.0.0"
   just_tiled:
     dependency: "direct overridden"
     description:
@@ -546,7 +528,7 @@ packages:
       path: "../../JustGameEngine/just_game_engine_workspace/plugins/just_ui_editor"
       relative: true
     source: path
-    version: "0.2.1-alpha.1"
+    version: "0.3.0-alpha.1"
   just_zstd:
     dependency: "direct overridden"
     description:
